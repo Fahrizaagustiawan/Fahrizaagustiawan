@@ -1,195 +1,212 @@
-<!-- =========================================================
-     FAHRIZA AGUSTIAWAN | PREMIUM GITHUB PROFILE README
-     Theme: Cyberpunk • Neon • Futuristic • Developer Portfolio
-========================================================== -->
+ <div align="center">
 
-<div align="center">
+<!-- ═══════════════════════════════════════════════════════ -->
+<!--                  PREMIUM PROFILE HEADER                  -->
+<!-- ═══════════════════════════════════════════════════════ -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:080B1A,20:171044,45:5521A8,70:007CBA,100:00D9A6&text=FAHRIZA%20AGUSTIAWAN&fontSize=58&fontColor=FFFFFF&fontAlignY=36&desc=FULL%20STACK%20DEVELOPER%20%7C%20TRPL%20STUDENT%20%7C%20TECH%20ENTHUSIAST&descSize=15&descAlignY=58&animation=twinkling&stroke=00E5FF&strokeWidth=1"/>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=25&duration=2500&pause=700&color=00E5FF&center=true&vCenter=true&width=850&height=50&lines=HELLO%2C+WORLD!+%F0%9F%91%8B;I'M+FAHRIZA+AGUSTIAWAN;ASPIRING+FULL+STACK+DEVELOPER+%F0%9F%9A%80;BUILDING+IDEAS+INTO+REALITY+%E2%9C%A8;LEARN.+BUILD.+INNOVATE.+REPEAT." alt="Typing Animation"/>
+
+<br/><br/>
 
 <a href="https://github.com/FahrizaAgustiawan">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:090B1A,20:24104F,45:7027C9,70:00CFFF,100:00F5A0&text=FAHRIZA%20AGUSTIAWAN&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%E2%80%A2%20TRPL%20STUDENT%20%E2%80%A2%20TECH%20ENTHUSIAST&descSize=15&descAlignY=58&animation=twinkling&stroke=00E5FF&strokeWidth=1"/>
+<img src="https://komarev.com/ghpvc/?username=FahrizaAgustiawan&style=for-the-badge&color=7027D8&label=PROFILE+VIEWS" alt="Profile Views"/>
 </a>
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=25&duration=2500&pause=800&color=00F5FF&center=true&vCenter=true&width=850&height=55&lines=HELLO%2C+WORLD!+%F0%9F%91%8B;I'M+FAHRIZA+AGUSTIAWAN;ASPIRING+FULL+STACK+DEVELOPER+%F0%9F%9A%80;TURNING+IDEAS+INTO+REALITY+%E2%9C%A8;CODE.+CREATE.+INNOVATE.+REPEAT." alt="Typing animation"/>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=FahrizaAgustiawan&label=PROFILE%20VIEWS&color=7027C9&style=for-the-badge" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/FahrizaAgustiawan?label=FOLLOWERS&style=for-the-badge&color=00CFFF&labelColor=090B1A" alt="Followers"/>
-<img src="https://img.shields.io/github/stars/FahrizaAgustiawan?label=TOTAL%20STARS&style=for-the-badge&color=00F5A0&labelColor=090B1A" alt="Stars"/>
+<a href="https://github.com/FahrizaAgustiawan?tab=followers">
+<img src="https://img.shields.io/github/followers/FahrizaAgustiawan?style=for-the-badge&logo=github&color=0891B2&labelColor=090B1A&label=FOLLOWERS" alt="Followers"/>
+</a>
+<a href="https://github.com/FahrizaAgustiawan?tab=repositories">
+<img src="https://img.shields.io/github/stars/FahrizaAgustiawan?style=for-the-badge&logo=github&color=10B981&labelColor=090B1A&label=STARS" alt="Stars"/>
+</a>
 
 <br/><br/>
 
 <a href="https://www.linkedin.com/in/fahriza-agustiawan-141113430">
-  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="mailto:Fahfifa54321@gmail.com">
-  <img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 <a href="https://instagram.com/Agustiawan_fahriza">
-  <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+<img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
 <a href="https://github.com/FahrizaAgustiawan">
-  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 <br/><br/>
 
-<img width="85%" src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Animated coding"/>
+<img width="80%" src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Coding Animation"/>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=2200&pause=500&color=00F5A0&center=true&vCenter=true&width=600&lines=%E2%9C%A6+CREATIVE+MINDSET;%E2%9C%A6+CONTINUOUS+LEARNING;%E2%9C%A6+BUILDING+THE+FUTURE" alt="Developer Mindset"/>
 
 </div>
 
----
+<br/>
 
-<div align="center">
+<!-- ═══════════════════════════════════════════════════════ -->
+<!--                       ABOUT ME                           -->
+<!-- ═══════════════════════════════════════════════════════ -->
 
-# `01` — WHO AM I?
-
-### 👨‍💻 A Developer in Progress. A Creator by Passion.
-
-</div>
+<h2 align="center">01 &nbsp; | &nbsp; ABOUT ME</h2>
 
 <table>
 <tr>
-<td width="55%" valign="middle">
+<td width="58%" valign="middle">
 
-### Hello! I'm Fahriza Agustiawan.
+### 👨‍💻 Hello, I'm Fahriza!
 
-I'm a **D4 Teknologi Rekayasa Perangkat Lunak** student passionate about technology, programming, and building digital experiences.
+I'm a **D4 Software Engineering Technology (TRPL)** student with a strong passion for programming, technology, and creating digital experiences.
 
-My journey started with computer networking. Now, I'm exploring the world of web development and working toward becoming a **Full Stack Developer**.
+My journey started with learning computer networking. Today, I'm exploring modern web development and continuously improving my programming skills.
 
-I believe great software isn't just about writing code. It's about solving problems, creating meaningful experiences, and continuously improving.
+I'm passionate about:
 
-**My philosophy:**
+- 🌐 Creating modern and responsive websites.
+- 💻 Exploring frontend and backend technologies.
+- 🎨 Designing clean and user-friendly interfaces.
+- 🧠 Improving logical thinking and problem-solving.
+- 🚀 Turning creative ideas into real projects.
 
-> Dream big. Write clean code. Build extraordinary things.
+**My ultimate goal:** Become a skilled Full Stack Developer who builds useful, innovative, and impactful applications.
 
 </td>
-<td width="45%" align="center" valign="middle">
+<td width="42%" align="center" valign="middle">
 
-<img width="100%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer coding animation"/>
+<img width="100%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer Working"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/STATUS-ALWAYS%20LEARNING-00C896?style=for-the-badge&labelColor=090B1A" alt="Learning Status"/>
 
 </td>
 </tr>
 </table>
 
+<br/>
+
 <div align="center">
 
-| 🚀 CURRENTLY | 🎯 MY GOAL | ⚡ MY INTEREST |
+| 🌱 CURRENTLY LEARNING | 🔨 CURRENTLY BUILDING | 🎯 FUTURE GOAL |
 |:---:|:---:|:---:|
-| Learning JavaScript | Full Stack Developer | Web Development |
-| Building Projects | Better Problem Solver | UI/UX Design |
-| Improving My Skills | Creating Useful Apps | Modern Technology |
+| JavaScript | Personal Projects | Full Stack Developer |
+| Web Development | Web Applications | Professional Developer |
+| Programming Logic | Creative Experiments | Software Engineer |
 
 </div>
 
 ---
 
+<!-- ═══════════════════════════════════════════════════════ -->
+<!--                    TECH STACK                            -->
+<!-- ═══════════════════════════════════════════════════════ -->
+
+<h2 align="center">02 &nbsp; | &nbsp; TECH STACK</h2>
+
 <div align="center">
 
-# `02` — TECHNOLOGY ARSENAL
-
-### 🛠️ Tools & Technologies I Explore
-
-*Every great creation begins with the right tools.*
+### 🌐 Programming & Development
 
 <br/>
 
-### 🌐 DEVELOPMENT
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,tailwind&theme=dark&perline=7" alt="Development skills"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,tailwind&theme=dark&perline=7" alt="Programming Languages and Frameworks"/>
 
 <br/><br/>
 
-### ⚙️ TOOLS & ENVIRONMENT
+### 🛠️ Tools & Development Environment
 
-<img src="https://skillicons.dev/icons?i=git,github,figma,vscode,linux&theme=dark&perline=7" alt="Developer tools"/>
+<br/>
+
+<img src="https://skillicons.dev/icons?i=git,github,figma,vscode,linux&theme=dark&perline=7" alt="Development Tools"/>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7027C9,50:00CFFF,100:00F5A0&height=3&section=header" width="80%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7027D8,50:00CFFF,100:00F5A0&height=3&section=header" width="75%"/>
+
+<br/>
+
+<sub>Always exploring new tools, technologies, and better ways to build.</sub>
 
 </div>
 
 ---
 
+<!-- ═══════════════════════════════════════════════════════ -->
+<!--                   LEARNING ROADMAP                       -->
+<!-- ═══════════════════════════════════════════════════════ -->
+
+<h2 align="center">03 &nbsp; | &nbsp; LEARNING ROADMAP</h2>
+
 <div align="center">
 
-# `03` — LEARNING PROGRESS
+### 📈 My Journey Towards Full Stack Development
 
-### 📚 My Developer Journey
-
-*One step at a time. One skill at a time.*
+*Every expert was once a beginner. Every line of code is progress.*
 
 </div>
 
 <table>
 <tr>
 <th align="left">TECHNOLOGY</th>
-<th align="center">STATUS</th>
+<th align="center">LEVEL</th>
 <th align="center">PROGRESS</th>
 </tr>
 <tr>
 <td>🟢 HTML</td>
-<td align="center">Completed</td>
-<td align="center">
-<img src="https://geps.dev/progress/100?dangerColor=00F5FF&warningColor=00F5FF&successColor=00F5FF" width="130"/>
-</td>
+<td align="center">Fundamentals</td>
+<td align="center"><img src="https://geps.dev/progress/100?dangerColor=00CFFF&warningColor=00CFFF&successColor=00CFFF" width="120"/></td>
 </tr>
 <tr>
 <td>🎨 CSS</td>
-<td align="center">Completed</td>
-<td align="center">
-<img src="https://geps.dev/progress/100?dangerColor=00F5FF&warningColor=00F5FF&successColor=00F5FF" width="130"/>
-</td>
+<td align="center">Fundamentals</td>
+<td align="center"><img src="https://geps.dev/progress/100?dangerColor=00CFFF&warningColor=00CFFF&successColor=00CFFF" width="120"/></td>
 </tr>
 <tr>
 <td>⚡ JavaScript</td>
 <td align="center">Learning</td>
-<td align="center">
-<img src="https://geps.dev/progress/70?dangerColor=8B5CF6&warningColor=8B5CF6&successColor=8B5CF6" width="130"/>
-</td>
+<td align="center"><img src="https://geps.dev/progress/70?dangerColor=8B5CF6&warningColor=8B5CF6&successColor=8B5CF6" width="120"/></td>
 </tr>
 <tr>
 <td>⚛️ Frontend Development</td>
-<td align="center">Up Next</td>
-<td align="center">
-<img src="https://geps.dev/progress/0?dangerColor=00CFFF&warningColor=00CFFF&successColor=00CFFF" width="130"/>
-</td>
+<td align="center">Upcoming</td>
+<td align="center"><img src="https://geps.dev/progress/0?dangerColor=00CFFF&warningColor=00CFFF&successColor=00CFFF" width="120"/></td>
 </tr>
 <tr>
 <td>🖥️ Backend Development</td>
-<td align="center">Up Next</td>
-<td align="center">
-<img src="https://geps.dev/progress/0?dangerColor=00CFFF&warningColor=00CFFF&successColor=00CFFF" width="130"/>
-</td>
+<td align="center">Upcoming</td>
+<td align="center"><img src="https://geps.dev/progress/0?dangerColor=00CFFF&warningColor=00CFFF&successColor=00CFFF" width="120"/></td>
 </tr>
 <tr>
 <td>🏆 Full Stack Development</td>
 <td align="center">Ultimate Goal</td>
-<td align="center">
-<img src="https://geps.dev/progress/0?dangerColor=00F5A0&warningColor=00F5A0&successColor=00F5A0" width="130"/>
-</td>
+<td align="center"><img src="https://geps.dev/progress/0?dangerColor=00F5A0&warningColor=00F5A0&successColor=00F5A0" width="120"/></td>
 </tr>
 </table>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=3000&pause=1000&color=00F5A0&center=true&vCenter=true&width=600&lines=LEVELING+UP+EVERY+SINGLE+DAY+%F0%9F%94%A5;THE+JOURNEY+IS+JUST+BEGINNING+%F0%9F%9A%80" alt="Learning motto"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=3000&pause=800&color=00F5A0&center=true&vCenter=true&width=650&lines=SMALL+STEPS.+BIG+DREAMS.+%F0%9F%9A%80;IMPROVING+MY+SKILLS+EVERY+DAY.+%F0%9F%94%A5" alt="Learning Motivation"/>
 
 </div>
 
 ---
 
+<!-- ═══════════════════════════════════════════════════════ -->
+<!--                    FEATURED PROJECTS                     -->
+<!-- ═══════════════════════════════════════════════════════ -->
+
+<h2 align="center">04 &nbsp; | &nbsp; FEATURED PROJECTS</h2>
+
 <div align="center">
 
-# `04` — FEATURED PROJECTS
+### 💎 Turning Ideas Into Digital Experiences
 
-### 💎 Things I've Built & Created
-
-*Turning concepts into functional digital experiences.*
+*Here are some of the projects I've worked on.*
 
 </div>
 
@@ -201,18 +218,23 @@ I believe great software isn't just about writing code. It's about solving probl
 
 ### 🚀 NEXORA
 
-<img src="https://img.shields.io/badge/PROJECT-ORDER%20MANAGEMENT-7027C9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PROJECT-ORDER%20MANAGEMENT-7027D8?style=for-the-badge" alt="Nexora"/>
+
+<br/><br/>
 
 </div>
 
-An application designed to help manage:
+A project focused on managing business operations through a practical digital interface.
 
-- 📦 Orders
-- 🛍️ Products
-- 👥 Customers
-- 💰 Discounts
+**Key Features**
 
-**Focus:** Data management, bulk order updates, and a practical admin workflow.
+- 📦 Order Management
+- 🛍️ Product Management
+- 👥 Customer Management
+- 💰 Discount Management
+- ⚙️ Bulk Order Updates
+
+**Focus:** Data management, functionality, and user experience.
 
 </td>
 <td width="50%" valign="top">
@@ -221,16 +243,23 @@ An application designed to help manage:
 
 ### 🍿 GENZ SNACK STORE
 
-<img src="https://img.shields.io/badge/PROJECT-ONLINE%20SNACK%20STORE-00A88F?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PROJECT-ONLINE%20STORE-009B83?style=for-the-badge" alt="GenZ Snack Store"/>
 
-A snack storefront designed to make product discovery easier.
+<br/><br/>
 
-- 🍪 Product categories
-- 🛒 Product browsing
-- 📱 Mobile-friendly interface
-- 🎨 User interface exploration
+</div>
 
-**Focus:** Product filtering, category navigation, and responsive design.
+A snack store concept designed to make discovering and browsing products easier.
+
+**Key Features**
+
+- 🍪 Product Categories
+- 🛒 Product Browsing
+- 🔎 Category Filtering
+- 📱 Responsive Interface
+- 🎨 User-Friendly Design
+
+**Focus:** Frontend development, product discovery, and interface design.
 
 </td>
 </tr>
@@ -238,72 +267,90 @@ A snack storefront designed to make product discovery easier.
 
 <div align="center">
 
+<br/>
+
 <a href="https://github.com/FahrizaAgustiawan?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories"/>
 </a>
 
 </div>
 
 ---
 
+<!-- ═══════════════════════════════════════════════════════ -->
+<!--                    GITHUB ANALYTICS                      -->
+<!-- ═══════════════════════════════════════════════════════ -->
+
+<h2 align="center">05 &nbsp; | &nbsp; GITHUB ANALYTICS</h2>
+
 <div align="center">
 
-# `05` — GITHUB ANALYTICS
+### 📊 My GitHub Statistics
 
-### 📊 My Coding Statistics
-
-*Every contribution represents another step forward.*
+*Tracking my coding journey, contributions, and development activity.*
 
 <br/>
 
 <a href="https://github.com/FahrizaAgustiawan">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=FahrizaAgustiawan&show_icons=true&count_private=true&hide_border=true&bg_color=090B1A&title_color=00F5FF&icon_color=8B5CF6&text_color=CBD5E1&ring_color=00F5FF&include_all_commits=true" alt="GitHub Stats"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=FahrizaAgustiawan&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=8B5CF6&text_color=C9D1D9&ring_color=00E5FF" alt="GitHub Statistics"/>
 </a>
 <a href="https://github.com/FahrizaAgustiawan">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FahrizaAgustiawan&layout=compact&langs_count=8&hide_border=true&bg_color=090B1A&title_color=00F5FF&text_color=CBD5E1" alt="Top Languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FahrizaAgustiawan&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=C9D1D9" alt="Most Used Languages"/>
 </a>
 
 <br/><br/>
 
 <a href="https://github.com/FahrizaAgustiawan">
-<img width="75%" src="https://streak-stats.demolab.com?user=FahrizaAgustiawan&theme=tokyonight&hide_border=true&background=090B1A&ring=00F5FF&fire=8B5CF6&currStreakLabel=00F5FF&sideLabels=CBD5E1&dates=64748B" alt="GitHub Streak"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=FahrizaAgustiawan&theme=tokyonight&hide_border=true&background=0D1117&ring=00E5FF&fire=8B5CF6&currStreakLabel=00E5FF&sideLabels=C9D1D9&dates=64748B" alt="GitHub Streak Statistics"/>
 </a>
 
 </div>
 
 ---
 
-<div align="center">
+<!-- ═══════════════════════════════════════════════════════ -->
+<!--                 CONTRIBUTION ANIMATION                   -->
+<!-- ═══════════════════════════════════════════════════════ -->
 
-# `06` — CONTRIBUTION UNIVERSE
+<h2 align="center">06 &nbsp; | &nbsp; CONTRIBUTION UNIVERSE</h2>
+
+<div align="center">
 
 ### 🐍 My Coding Activity
 
-*Every square tells a little story about my coding journey.*
+*Every contribution represents dedication, consistency, and progress.*
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation"/>
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7027C9,50:00CFFF,100:00F5A0&height=3&section=header" width="80%"/>
+<a href="https://github.com/FahrizaAgustiawan?tab=overview">
+<img src="https://img.shields.io/badge/VIEW%20MY%20CONTRIBUTIONS-161B22?style=for-the-badge&logo=github&logoColor=white" alt="View Contributions"/>
+</a>
 
 </div>
 
 ---
 
+<!-- ═══════════════════════════════════════════════════════ -->
+<!--                     CURRENT FOCUS                        -->
+<!-- ═══════════════════════════════════════════════════════ -->
+
+<h2 align="center">07 &nbsp; | &nbsp; CURRENT FOCUS</h2>
+
 <div align="center">
 
-# `07` — CURRENT MISSION
+### 🎯 Three Things That Drive My Growth
 
-### 🎮 What I'm Focused On
+<br/>
 
 <table>
 <tr>
 <td align="center" width="33%">
 
-<img src="https://img.shields.io/badge/01-LEARNING-7027C9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/01-LEARNING-7027D8?style=for-the-badge" alt="Learning"/>
 
 <br/><br/>
 
@@ -317,13 +364,13 @@ A snack storefront designed to make product discovery easier.
 </td>
 <td align="center" width="33%">
 
-<img src="https://img.shields.io/badge/02-BUILDING-007FA8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/02-BUILDING-007FA8?style=for-the-badge" alt="Building"/>
 
 <br/><br/>
 
 ### 🔨 BUILD
 
-- Practical Projects
+- Small Projects
 - Personal Website
 - Web Applications
 - Creative Experiments
@@ -331,7 +378,7 @@ A snack storefront designed to make product discovery easier.
 </td>
 <td align="center" width="33%">
 
-<img src="https://img.shields.io/badge/03-IMPROVING-00865B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/03-IMPROVING-00865B?style=for-the-badge" alt="Improving"/>
 
 <br/><br/>
 
@@ -350,58 +397,64 @@ A snack storefront designed to make product discovery easier.
 
 ---
 
+<!-- ═══════════════════════════════════════════════════════ -->
+<!--                    DEVELOPER PHILOSOPHY                  -->
+<!-- ═══════════════════════════════════════════════════════ -->
+
+<h2 align="center">08 &nbsp; | &nbsp; DEVELOPER PHILOSOPHY</h2>
+
 <div align="center">
 
-# `08` — BEYOND THE CODE
-
-### ✨ My Developer Mindset
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3500&pause=1000&color=8B5CF6&center=true&vCenter=true&width=750&lines=Stay+Curious.;Keep+Experimenting.;Never+Stop+Learning.;Create+Something+Meaningful." alt="Developer mindset"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=3500&pause=1000&color=8B5CF6&center=true&vCenter=true&width=750&height=100&lines=THINK+CREATIVELY.;CODE+INTENTIONALLY.;BUILD+FEARLESSLY.;NEVER+STOP+LEARNING." alt="Developer Philosophy"/>
 
 <br/><br/>
 
-| 🧠 PRINCIPLE | 💡 MEANING |
+| PRINCIPLE | MY MINDSET |
 |:---|:---|
-| Continuous Learning | Always explore something new. |
-| Creative Thinking | Find better ways to solve problems. |
-| Clean Development | Write code that makes sense. |
-| Consistency | Small improvements create big results. |
-| Innovation | Don't be afraid to experiment. |
+| 🧠 Continuous Learning | There is always something new to discover. |
+| 💡 Creative Thinking | Every problem has an opportunity for innovation. |
+| ⚙️ Clean Development | Write code that is readable and maintainable. |
+| 🔥 Consistency | Small improvements create meaningful progress. |
+| 🚀 Innovation | Experiment, explore, and build something different. |
 
 </div>
 
 ---
 
+<!-- ═══════════════════════════════════════════════════════ -->
+<!--                       CONNECT                            -->
+<!-- ═══════════════════════════════════════════════════════ -->
+
+<h2 align="center">09 &nbsp; | &nbsp; LET'S CONNECT</h2>
+
 <div align="center">
 
-# `09` — LET'S CONNECT
+### 🤝 Let's Create Something Extraordinary!
 
-### 🤝 Have an Idea? Let's Build Something Great!
-
-I'm always excited to connect with fellow developers, exchange ideas, learn new things, and collaborate on interesting projects.
+I'm always excited to connect with developers, exchange knowledge, explore new technologies, and collaborate on interesting projects.
 
 <br/>
 
 <a href="mailto:Fahfifa54321@gmail.com">
-<img src="https://img.shields.io/badge/LET'S%20TALK-GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/EMAIL%20ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Me"/>
 </a>
 <a href="https://www.linkedin.com/in/fahriza-agustiawan-141113430">
-<img src="https://img.shields.io/badge/CONNECT-LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="https://instagram.com/Agustiawan_fahriza">
-<img src="https://img.shields.io/badge/FOLLOW-INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+<img src="https://img.shields.io/badge/FOLLOW%20ON%20INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5A0,30:00CFFF,65:7027C9,100:090B1A&height=170&section=footer&text=THANKS%20FOR%20VISITING!&fontSize=30&fontColor=FFFFFF&fontAlignY=55&animation=twinkling"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&section=footer&color=0:00F5A0,30:00CFFF,65:7027D8,100:080B1A&animation=twinkling"/>
 
-### ⚡ CODE • CREATE • INNOVATE • REPEAT
+### ⚡ DREAM BIG. CODE SMART. BUILD THE FUTURE.
 
-<sub>Designed & maintained by <b>Fahriza Agustiawan</b></sub>
+**Thanks for visiting my GitHub profile!** 💙
 
-<sub>© 2026 — Keep building your future.</sub>
+<sub>Designed with passion by <b>Fahriza Agustiawan</b></sub>
+
+<sub>© 2026 • Learn Something New Every Day.</sub>
 
 </div>
