@@ -1,40 +1,33 @@
-<a name="fa-atas"></a>
-<p align="center">
-  <picture>
-    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/hero-night-mobile.svg">
-    <source media="(max-width: 640px)" srcset="./assets/hero-dawn-mobile.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-night.svg">
-    <img src="./assets/hero-dawn.svg" width="100%" alt="Fahriza Agustiawan • Web Developer • Mahasiswa D4 TRPL">
-  </picture>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="#fa-proyek"><img src="./assets/go-proyek.svg" width="104" alt="Proyek"></a>
-  <a href="#fa-belajar"><img src="./assets/go-belajar.svg" width="104" alt="Belajar"></a>
-  <a href="#fa-github"><img src="./assets/go-github.svg" width="104" alt="GitHub"></a>
-  <a href="#fa-kuis"><img src="./assets/go-kuis.svg" width="104" alt="Kuis JS"></a>
-  <a href="#fa-arcade"><img src="./assets/go-arcade.svg" width="104" alt="Arcade"></a>
-  <a href="#fa-kontak"><img src="./assets/go-kontak.svg" width="104" alt="Kontak"></a>
-</p>
+# Fahriza Agustiawan
 
-<p align="center">
-  Halo, aku <strong>Fahriza Agustiawan</strong>, mahasiswa <strong>D4 Teknologi Rekayasa Perangkat Lunak</strong>.<br>
-  Aku mulai dengan mempelajari jaringan komputer. Sekarang aku ingin menjadi <strong>full-stack developer</strong>.<br>
-  Aku suka membuat antarmuka web yang mudah digunakan, terutama di layar HP.
-</p>
+### Web Developer · Mahasiswa D4 Teknologi Rekayasa Perangkat Lunak
 
-<a name="fa-proyek"></a>
-<h2><img src="./assets/folder.svg" width="29" alt=""> Proyek pilihan</h2>
+Membangun antarmuka web yang sederhana, responsif, dan nyaman digunakan.
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 640px)" srcset="./assets/projects-mobile.svg">
-    <img src="./assets/projects.svg" width="100%" alt="Nexora untuk mengelola pesanan, produk, pelanggan, dan diskon. GenZ Snack Store untuk mencari camilan berdasarkan kategori.">
-  </picture>
-</p>
+[![GitHub](https://img.shields.io/badge/GitHub-FahrizaAgustiawan-181717?style=for-the-badge&logo=github)](https://github.com/FahrizaAgustiawan)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/fahriza-agustiawan-141113430)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram)](https://instagram.com/Agustiawan_fahriza)
+
+</div>
+
+---
+
+## 👋 Tentang saya
+
+Halo, aku **Fahriza Agustiawan**, mahasiswa **D4 Teknologi Rekayasa Perangkat Lunak**.
+
+Aku memulai perjalanan dengan mempelajari jaringan komputer. Sekarang, aku berfokus mengembangkan kemampuan menjadi **full-stack developer**. Aku suka membuat antarmuka web yang mudah digunakan, terutama di layar HP.
+
+## 🚀 Proyek pilihan
+
+### Nexora
+
+Aplikasi untuk mengelola pesanan, produk, pelanggan, dan diskon.
 
 <details>
-<summary><strong>Nexora</strong> · Bagaimana cara memperbarui banyak pesanan sekaligus?</summary>
+<summary><strong>Bagaimana cara memperbarui banyak pesanan sekaligus?</strong></summary>
 
 Bayangkan ada 30 pesanan dan lima di antaranya siap dikirim. Aku ingin admin cukup memilih lima pesanan itu, memeriksa jumlah yang dipilih, lalu mengubah statusnya dalam satu langkah.
 
@@ -42,8 +35,12 @@ Saat menguji fitur ini, aku memastikan **25 pesanan lain tetap sama**, termasuk 
 
 </details>
 
+### GenZ Snack Store
+
+Toko camilan yang membantu pengunjung mencari produk berdasarkan kategori.
+
 <details>
-<summary><strong>GenZ Snack Store</strong> · Apa yang terjadi saat kategori berganti?</summary>
+<summary><strong>Apa yang terjadi saat kategori berganti?</strong></summary>
 
 Aku ingin pengunjung bisa berpindah dari semua produk ke satu kategori camilan di layar kecil. Kategori yang dipilih harus tetap terlihat, dan daftar produk harus langsung sesuai dengan pilihan itu.
 
@@ -51,80 +48,59 @@ Detail yang sedang kukerjakan meliputi pergeseran produk unggulan, tombol katego
 
 </details>
 
-<a name="fa-belajar"></a>
-<h2><img src="./assets/cup.svg" width="29" alt=""> Perjalanan belajar</h2>
+## 🧭 Perjalanan belajar
 
 Aku belajar **JavaScript** dengan membuat filter produk dan fitur untuk memilih beberapa pesanan sekaligus.
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 640px)" srcset="./assets/roadmap-mobile.svg">
-    <img src="./assets/roadmap.svg" width="100%" alt="Peta belajar dari HTML, CSS, JavaScript, frontend, dan backend menuju full stack.">
-  </picture>
-</p>
-
 ### Teknologi dan alat
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 640px)" srcset="./assets/tools-mobile.svg">
-    <img src="./assets/tools.svg" width="100%" alt="HTML, CSS, JavaScript, React, Tailwind CSS, Node.js, Python, Git, GitHub, Figma, VS Code, dan Linux.">
-  </picture>
-</p>
+<div align="center">
 
-<a name="fa-github"></a>
-<h2><img src="./assets/branch.svg" width="29" alt=""> Aktivitas GitHub</h2>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-<p align="center">
-  <a href="https://github.com/FahrizaAgustiawan?tab=overview">
-    <picture>
-      <source media="(max-width: 640px)" srcset="./assets/activity-mobile.svg">
-      <img src="./assets/activity.svg" width="100%" alt="Ular piksel di kalender kontribusi. Lihat aktivitas GitHub Fahriza.">
-    </picture>
-  </a>
-</p>
+</div>
 
-### Kota kontribusi
+## 📊 Aktivitas GitHub
 
-Setiap gedung mewakili satu dari **12 pekan terakhir**. Jendela emas menandai pekan paling aktif.
+<div align="center">
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 640px)" srcset="./assets/city-mobile.svg">
-    <img src="./assets/city.svg" width="100%" alt="Kota piksel dan kereta malam. Setelah sinkronisasi, tinggi gedung menunjukkan jumlah kontribusi per pekan.">
-  </picture>
-</p>
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=FahrizaAgustiawan&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github)](https://github.com/FahrizaAgustiawan)
 
-<details>
-<summary>Cara membaca kedua grafik</summary>
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=FahrizaAgustiawan&layout=compact&hide_border=true&theme=tokyonight)](https://github.com/FahrizaAgustiawan)
 
-Ular bergerak mengikuti kalender kontribusi GitHub. Warna kotak makin terang ketika jumlah kontribusi harian meningkat. Rekor beruntun dihitung dari hari aktif berturut-turut dalam rentang yang tertulis.
+</div>
 
-Kota menampilkan pekan Senin sampai Minggu. Tanggal di bawah rel adalah tanggal awal pekan. Pekan yang masih berjalan belum dihitung. Sebelum pembaruan pertama, kedua gambar menampilkan ilustrasi tanpa angka statistik.
-
-</details>
-
-<a name="fa-kuis"></a>
-<h2><img src="./assets/code.svg" width="29" alt=""> Kuis JavaScript</h2>
+## 🧩 Kuis JavaScript
 
 Tebak hasilnya, lalu buka tiap soal untuk memeriksa jawabanmu.
 
 <details>
-<summary><strong>01</strong>　Apa hasil <code>"5" + 2</code>?</summary>
+<summary><strong>01 · Apa hasil "5" + 2?</strong></summary>
 
-**Hasilnya adalah `"52"`.** JavaScript mengubah angka 2 menjadi teks lalu menyambungkannya dengan `"5"`. Untuk menjumlahkannya, gunakan `Number("5") + 2`.
-
-</details>
-
-<details>
-<summary><strong>02</strong>　Berapa nilai <code>[0, 2, 0, 4].filter(Boolean).length</code>?</summary>
-
-**Hasilnya 2.** Kedua angka nol dianggap `false` oleh `Boolean`. Hanya 2 dan 4 yang tersisa. Di katalog produk, gunakan `stok.filter(n => n > 0)` ketika kamu hanya ingin menampilkan stok positif.
+**Hasilnya adalah `"52"`.** JavaScript mengubah angka `2` menjadi teks lalu menyambungkannya dengan `"5"`. Untuk menjumlahkannya, gunakan `Number("5") + 2`.
 
 </details>
 
 <details>
-<summary><strong>03</strong>　Mana yang berjalan dulu, <code>.then()</code> dari Promise yang sudah selesai atau timer 0 ms?</summary>
+<summary><strong>02 · Berapa nilai [0, 2, 0, 4].filter(Boolean).length?</strong></summary>
+
+**Hasilnya 2.** Kedua angka nol dianggap `false` oleh `Boolean`. Hanya `2` dan `4` yang tersisa. Di katalog produk, gunakan `stok.filter(n => n > 0)` ketika kamu hanya ingin menampilkan stok positif.
+
+</details>
+
+<details>
+<summary><strong>03 · Mana yang berjalan dulu: Promise yang sudah selesai atau timer 0 ms?</strong></summary>
 
 ```js
 console.log("A")
@@ -137,37 +113,28 @@ console.log("D")
 
 </details>
 
-<a name="fa-arcade"></a>
-<h2><img src="./assets/game.svg" width="29" alt=""> Pixel Arcade</h2>
+## 🎮 Pixel Arcade
 
-<p align="center">
-  <a href="./arcade/dermaga.md">
-    <picture>
-      <source media="(max-width: 640px)" srcset="./assets/arcade-mobile.svg">
-      <img src="./assets/arcade.svg" width="100%" alt="Mulai main Oyen dan Lentera Danau. Petualangan dengan dua rute dan tiga akhir cerita.">
-    </picture>
-  </a>
-</p>
+**Oyen dan Lentera Danau** — petualangan dengan dua rute dan tiga akhir cerita.
 
-<p align="center">Bantu Oyen mengantar lentera pulang sebelum fajar.<br><strong>Dua rute · Tiga akhir cerita</strong></p>
+[Buka repositori Pixel Arcade](https://github.com/FahrizaAgustiawan)
 
-<a name="fa-kontak"></a>
-<h2><img src="./assets/mail.svg" width="29" alt=""> Kontak</h2>
+Bantu Oyen mengantar lentera pulang sebelum fajar.
 
-<p align="center">
-  <a href="mailto:Fahfifa54321@gmail.com">
-    <picture>
-      <source media="(max-width: 640px)" srcset="./assets/contact-mobile.svg">
-      <img src="./assets/contact.svg" width="100%" alt="Kirim email ke Fahriza. Terbuka untuk peluang kerja, proyek lepas, dan kolaborasi.">
-    </picture>
-  </a>
-</p>
+## 📬 Kontak
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/fahriza-agustiawan-141113430"><img src="./assets/linkedin.svg" width="134" alt="LinkedIn"></a>
-  <a href="mailto:Fahfifa54321@gmail.com"><img src="./assets/email.svg" width="134" alt="Email"></a>
-  <a href="https://instagram.com/Agustiawan_fahriza"><img src="./assets/instagram.svg" width="134" alt="Instagram"></a>
-  <a href="https://github.com/FahrizaAgustiawan?tab=repositories"><img src="./assets/github.svg" width="134" alt="Repositori GitHub"></a>
-</p>
+Terbuka untuk peluang kerja, proyek lepas, dan kolaborasi.
 
-<p align="center"><a href="#fa-atas"><img src="./assets/top.svg" width="160" alt="Kembali ke atas"></a></p>
+- **Email:** [Fahfifa54321@gmail.com](mailto:Fahfifa54321@gmail.com)
+- **LinkedIn:** [fahriza-agustiawan](https://www.linkedin.com/in/fahriza-agustiawan-141113430)
+- **Instagram:** [@Agustiawan_fahriza](https://instagram.com/Agustiawan_fahriza)
+- **GitHub:** [FahrizaAgustiawan](https://github.com/FahrizaAgustiawan)
+
+---
+
+<div align="center">
+
+**Terima kasih sudah berkunjung!**  
+<sub>Dibuat dengan semangat belajar dan terus berkembang.</sub>
+
+</div>
