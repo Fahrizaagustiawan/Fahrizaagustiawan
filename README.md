@@ -1,460 +1,475 @@
- <div align="center">
+&#x20;\<div align="center">
 
-<!-- ═══════════════════════════════════════════════════════ -->
-<!--                  PREMIUM PROFILE HEADER                  -->
-<!-- ═══════════════════════════════════════════════════════ -->
+\<!-- ═══════════════════════════════════════════════════════      NEON RAINBOW CYBERPUNK HEADER ═══════════════════════════════════════════════════════ -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:080B1A,20:171044,45:5521A8,70:007CBA,100:00D9A6&text=FAHRIZA%20AGUSTIAWAN&fontSize=58&fontColor=FFFFFF&fontAlignY=36&desc=FULL%20STACK%20DEVELOPER%20%7C%20TRPL%20STUDENT%20%7C%20TECH%20ENTHUSIAST&descSize=15&descAlignY=58&animation=twinkling&stroke=00E5FF&strokeWidth=1"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:FF006E,15\:FF00FF,30:8B5CF6,45:00D9FF,60:00F0FF,75:00FF88,90\:FFD700,100\:FF006E&height=250&section=header&text=FAHRIZA%20AGUSTIAWAN&fontSize=68&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=%E2%9C%A6%20FULL%20STACK%20DEVELOPER%20%E2%9C%A6%20TRPL%20STUDENT%20%E2%9C%A6%20TECH%20ENTHUSIAST%20%E2%9C%A6&descAlignY=58&descSize=17&stroke=00F0FF&strokeWidth=2](https://capsule-render.vercel.app/api?type=waving\&color=0\:FF006E,15\:FF00FF,30:8B5CF6,45:00D9FF,60:00F0FF,75:00FF88,90\:FFD700,100\:FF006E\&height=250\&section=header\&text=FAHRIZA%20AGUSTIAWAN\&fontSize=68\&fontColor=ffffff\&animation=twinkling\&fontAlignY=35\&desc=%E2%9C%A6%20FULL%20STACK%20DEVELOPER%20%E2%9C%A6%20TRPL%20STUDENT%20%E2%9C%A6%20TECH%20ENTHUSIAST%20%E2%9C%A6\&descAlignY=58\&descSize=17\&stroke=00F0FF\&strokeWidth=2)" width="100%"/>
 
-<br/>
+\<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=25&duration=2500&pause=700&color=00E5FF&center=true&vCenter=true&width=850&height=50&lines=HELLO%2C+WORLD!+%F0%9F%91%8B;I'M+FAHRIZA+AGUSTIAWAN;ASPIRING+FULL+STACK+DEVELOPER+%F0%9F%9A%80;BUILDING+IDEAS+INTO+REALITY+%E2%9C%A8;LEARN.+BUILD.+INNOVATE.+REPEAT." alt="Typing Animation"/>
+\<!-- MATRIX RAIN EFFECT -->
 
-<br/><br/>
+\<img src="[https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif](https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif)" width="100%" alt="Matrix Animation"/>
 
-<a href="https://github.com/FahrizaAgustiawan">
-<img src="https://komarev.com/ghpvc/?username=FahrizaAgustiawan&style=for-the-badge&color=7027D8&label=PROFILE+VIEWS" alt="Profile Views"/>
-</a>
-<a href="https://github.com/FahrizaAgustiawan?tab=followers">
-<img src="https://img.shields.io/github/followers/FahrizaAgustiawan?style=for-the-badge&logo=github&color=0891B2&labelColor=090B1A&label=FOLLOWERS" alt="Followers"/>
-</a>
-<a href="https://github.com/FahrizaAgustiawan?tab=repositories">
-<img src="https://img.shields.io/github/stars/FahrizaAgustiawan?style=for-the-badge&logo=github&color=10B981&labelColor=090B1A&label=STARS" alt="Stars"/>
-</a>
+\<br/>
 
-<br/><br/>
+\<!-- MULTI LINE TYPING EFFECT -->
 
-<a href="https://www.linkedin.com/in/fahriza-agustiawan-141113430">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:Fahfifa54321@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-<a href="https://instagram.com/Agustiawan_fahriza">
-<img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
-<a href="https://github.com/FahrizaAgustiawan">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
+\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=30&duration=1800&pause=450&color=00F0FF&center=true&vCenter=true&multiline=true&repeat=true&width=950&height=150&lines=%F0%9F%91%8B+HALO%2C+SAYA+FAHRIZA+AGUSTIAWAN;%F0%9F%92%BB+FULL+STACK+DEVELOPER+%7C+TRPL+STUDENT;%F0%9F%9A%80+TURNING+IDEAS+INTO+REALITY;%E2%9A%A1+CODE.+CREATE.+INNOVATE.+REPEAT](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=800\&size=30\&duration=1800\&pause=450\&color=00F0FF\&center=true\&vCenter=true\&multiline=true\&repeat=true\&width=950\&height=150\&lines=%F0%9F%91%8B+HALO%2C+SAYA+FAHRIZA+AGUSTIAWAN;%F0%9F%92%BB+FULL+STACK+DEVELOPER+%7C+TRPL+STUDENT;%F0%9F%9A%80+TURNING+IDEAS+INTO+REALITY;%E2%9A%A1+CODE.+CREATE.+INNOVATE.+REPEAT)." alt="Typing SVG"/>
+\</a>
 
-<br/><br/>
+\<br/>\<br/>
 
-<img width="80%" src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Coding Animation"/>
+\<!-- NEON SOCIAL BADGES -->
 
-<br/>
+\<a href="[https://www.linkedin.com/in/fahriza-agustiawan-141113430](https://www.linkedin.com/in/fahriza-agustiawan-141113430)">
+\<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=00F0FF&labelColor=080B18](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=00F0FF\&labelColor=080B18)"/>
+\</a>
+\<a href="mailto\:Fahfifa54321\@gmail.com">
+\<img src="[https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=FFFFFF&labelColor=080B18](https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge\&logo=gmail\&logoColor=FFFFFF\&labelColor=080B18)"/>
+\</a>
+\<a href="[https://instagram.com/Agustiawan_fahriza](https://instagram.com/Agustiawan_fahriza)">
+\<img src="[https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=FFFFFF&labelColor=080B18](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge\&logo=instagram\&logoColor=FFFFFF\&labelColor=080B18)"/>
+\</a>
+\<a href="[https://github.com/FahrizaAgustiawan](https://github.com/FahrizaAgustiawan)">
+\<img src="[https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=080B18](https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge\&logo=github\&logoColor=FFFFFF\&labelColor=080B18)"/>
+\</a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=2200&pause=500&color=00F5A0&center=true&vCenter=true&width=600&lines=%E2%9C%A6+CREATIVE+MINDSET;%E2%9C%A6+CONTINUOUS+LEARNING;%E2%9C%A6+BUILDING+THE+FUTURE" alt="Developer Mindset"/>
+\<br/>\<br/>
 
-</div>
+\<!-- ANIMATED STATUS -->
 
-<br/>
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=1300&pause=250&color=00FF88&center=true&vCenter=true&width=650&lines=%F0%9F%9F%A2+OPEN+TO+WORK;%F0%9F%92%BC+AVAILABLE+FOR+FREELANCE;%F0%9F%A4%9D+READY+TO+COLLABORATE;%F0%9F%9A%80+ALWAYS+BUILDING+SOMETHING+NEW](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=17\&duration=1300\&pause=250\&color=00FF88\&center=true\&vCenter=true\&width=650\&lines=%F0%9F%9F%A2+OPEN+TO+WORK;%F0%9F%92%BC+AVAILABLE+FOR+FREELANCE;%F0%9F%A4%9D+READY+TO+COLLABORATE;%F0%9F%9A%80+ALWAYS+BUILDING+SOMETHING+NEW)" alt="Status Animation"/>
 
-<!-- ═══════════════════════════════════════════════════════ -->
-<!--                       ABOUT ME                           -->
-<!-- ═══════════════════════════════════════════════════════ -->
+\<br/>\<br/>
 
-<h2 align="center">01 &nbsp; | &nbsp; ABOUT ME</h2>
+\<!-- CODING GIF -->
 
-<table>
-<tr>
-<td width="58%" valign="middle">
+\<img src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" width="550" alt="Coding Animation"/>
 
-### 👨‍💻 Hello, I'm Fahriza!
+\<br/>\<br/>
 
-I'm a **D4 Software Engineering Technology (TRPL)** student with a strong passion for programming, technology, and creating digital experiences.
+\<!-- TECH STACK ICONS -->
 
-My journey started with learning computer networking. Today, I'm exploring modern web development and continuously improving my programming skills.
+\<img src="[https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,tailwind,git,github,figma,vscode,linux&theme=dark&perline=12](https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,tailwind,git,github,figma,vscode,linux\&theme=dark\&perline=12)"/>
 
-I'm passionate about:
+\<br/>\<br/>
 
-- 🌐 Creating modern and responsive websites.
-- 💻 Exploring frontend and backend technologies.
-- 🎨 Designing clean and user-friendly interfaces.
-- 🧠 Improving logical thinking and problem-solving.
-- 🚀 Turning creative ideas into real projects.
+\<!-- NEON SEPARATOR -->
 
-**My ultimate goal:** Become a skilled Full Stack Developer who builds useful, innovative, and impactful applications.
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0\:FF006E,25:8B5CF6,50:00F0FF,75:00FF88,100\:FFD700&height=4&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0\:FF006E,25:8B5CF6,50:00F0FF,75:00FF88,100\:FFD700\&height=4\&section=header)" width="100%"/>
 
-</td>
-<td width="42%" align="center" valign="middle">
+\</div>
 
-<img width="100%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer Working"/>
+\<!-- ═══════════════════════════════════════════════════════
+&#x20;                     LEARNING PROGRESS
+═══════════════════════════════════════════════════════ -->
 
-<br/>
+\<h2 align="center">🌌 LEARNING PROGRESS\</h2>
 
-<img src="https://img.shields.io/badge/STATUS-ALWAYS%20LEARNING-00C896?style=for-the-badge&labelColor=090B1A" alt="Learning Status"/>
+\<div align="center">
 
-</td>
-</tr>
-</table>
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2500&pause=700&color=8B5CF6&center=true&vCenter=true&width=650&lines=EVERY+DAY+IS+A+NEW+OPPORTUNITY.;LEARN+MORE.+BUILD+MORE.+BECOME+BETTER](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=17\&duration=2500\&pause=700\&color=8B5CF6\&center=true\&vCenter=true\&width=650\&lines=EVERY+DAY+IS+A+NEW+OPPORTUNITY.;LEARN+MORE.+BUILD+MORE.+BECOME+BETTER)." alt="Learning Animation"/>
 
-<br/>
+\<br/>\<br/>
 
-<div align="center">
+\<table>
+\<tr>
+\<td align="center" width="150">
 
-| 🌱 CURRENTLY LEARNING | 🔨 CURRENTLY BUILDING | 🎯 FUTURE GOAL |
-|:---:|:---:|:---:|
-| JavaScript | Personal Projects | Full Stack Developer |
-| Web Development | Web Applications | Professional Developer |
-| Programming Logic | Creative Experiments | Software Engineer |
+\<img src="[https://img.shields.io/badge/HTML-22C55E?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML-22C55E?style=for-the-badge\&logo=html5\&logoColor=white)"/>
 
-</div>
+### 🟢
 
----
+**HTML**
 
-<!-- ═══════════════════════════════════════════════════════ -->
-<!--                    TECH STACK                            -->
-<!-- ═══════════════════════════════════════════════════════ -->
+Fundamentals
 
-<h2 align="center">02 &nbsp; | &nbsp; TECH STACK</h2>
+\</td> \<td align="center" width="150">
 
-<div align="center">
+\<img src="[https://img.shields.io/badge/CSS-22C55E?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS-22C55E?style=for-the-badge\&logo=css3\&logoColor=white)"/>
 
-### 🌐 Programming & Development
+### 🟢
 
-<br/>
+**CSS**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,tailwind&theme=dark&perline=7" alt="Programming Languages and Frameworks"/>
+Fundamentals
 
-<br/><br/>
+\</td>
+\<td align="center" width="150">
 
-### 🛠️ Tools & Development Environment
+\<img src="[https://img.shields.io/badge/JS-F59E0B?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JS-F59E0B?style=for-the-badge\&logo=javascript\&logoColor=black)"/>
 
-<br/>
+### 🟡
 
-<img src="https://skillicons.dev/icons?i=git,github,figma,vscode,linux&theme=dark&perline=7" alt="Development Tools"/>
+**JavaScript**
 
-<br/><br/>
+Learning
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7027D8,50:00CFFF,100:00F5A0&height=3&section=header" width="75%"/>
+\</td>
+\<td align="center" width="150">
 
-<br/>
+\<img src="[https://img.shields.io/badge/FRONTEND-64748B?style=for-the-badge&logo=react&logoColor=white](https://img.shields.io/badge/FRONTEND-64748B?style=for-the-badge\&logo=react\&logoColor=white)"/>
 
-<sub>Always exploring new tools, technologies, and better ways to build.</sub>
+### ⚪
 
-</div>
+**Frontend**
 
----
+Next
 
-<!-- ═══════════════════════════════════════════════════════ -->
-<!--                   LEARNING ROADMAP                       -->
-<!-- ═══════════════════════════════════════════════════════ -->
+\</td>
+\<td align="center" width="150">
 
-<h2 align="center">03 &nbsp; | &nbsp; LEARNING ROADMAP</h2>
+\<img src="[https://img.shields.io/badge/BACKEND-64748B?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/BACKEND-64748B?style=for-the-badge\&logo=nodedotjs\&logoColor=white)"/>
 
-<div align="center">
+### ⚪
 
-### 📈 My Journey Towards Full Stack Development
+**Backend**
 
-*Every expert was once a beginner. Every line of code is progress.*
+Next
 
-</div>
+\</td>
+\</tr>
+\</table>
 
-<table>
-<tr>
-<th align="left">TECHNOLOGY</th>
-<th align="center">LEVEL</th>
-<th align="center">PROGRESS</th>
-</tr>
-<tr>
-<td>🟢 HTML</td>
-<td align="center">Fundamentals</td>
-<td align="center"><img src="https://geps.dev/progress/100?dangerColor=00CFFF&warningColor=00CFFF&successColor=00CFFF" width="120"/></td>
-</tr>
-<tr>
-<td>🎨 CSS</td>
-<td align="center">Fundamentals</td>
-<td align="center"><img src="https://geps.dev/progress/100?dangerColor=00CFFF&warningColor=00CFFF&successColor=00CFFF" width="120"/></td>
-</tr>
-<tr>
-<td>⚡ JavaScript</td>
-<td align="center">Learning</td>
-<td align="center"><img src="https://geps.dev/progress/70?dangerColor=8B5CF6&warningColor=8B5CF6&successColor=8B5CF6" width="120"/></td>
-</tr>
-<tr>
-<td>⚛️ Frontend Development</td>
-<td align="center">Upcoming</td>
-<td align="center"><img src="https://geps.dev/progress/0?dangerColor=00CFFF&warningColor=00CFFF&successColor=00CFFF" width="120"/></td>
-</tr>
-<tr>
-<td>🖥️ Backend Development</td>
-<td align="center">Upcoming</td>
-<td align="center"><img src="https://geps.dev/progress/0?dangerColor=00CFFF&warningColor=00CFFF&successColor=00CFFF" width="120"/></td>
-</tr>
-<tr>
-<td>🏆 Full Stack Development</td>
-<td align="center">Ultimate Goal</td>
-<td align="center"><img src="https://geps.dev/progress/0?dangerColor=00F5A0&warningColor=00F5A0&successColor=00F5A0" width="120"/></td>
-</tr>
-</table>
+\</div>
 
-<div align="center">
+\<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=3000&pause=800&color=00F5A0&center=true&vCenter=true&width=650&lines=SMALL+STEPS.+BIG+DREAMS.+%F0%9F%9A%80;IMPROVING+MY+SKILLS+EVERY+DAY.+%F0%9F%94%A5" alt="Learning Motivation"/>
+\<!-- ═══════════════════════════════════════════════════════
+&#x20;                        ROADMAP
+═══════════════════════════════════════════════════════ -->
 
-</div>
+\<div align="center">
 
----
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0\:FF006E,50:8B5CF6,100:00F0FF&height=3&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0\:FF006E,50:8B5CF6,100:00F0FF\&height=3\&section=header)" width="85%"/>
 
-<!-- ═══════════════════════════════════════════════════════ -->
-<!--                    FEATURED PROJECTS                     -->
-<!-- ═══════════════════════════════════════════════════════ -->
+\<h2>🎯 DEVELOPER ROADMAP\</h2>
 
-<h2 align="center">04 &nbsp; | &nbsp; FEATURED PROJECTS</h2>
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2500&pause=600&color=00F0FF&center=true&vCenter=true&width=600&lines=MY+JOURNEY+TO+FULL+STACK+DEVELOPMENT;%F0%9F%9A%80+UNLOCKING+NEW+SKILLS+EVERY+DAY](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=15\&duration=2500\&pause=600\&color=00F0FF\&center=true\&vCenter=true\&width=600\&lines=MY+JOURNEY+TO+FULL+STACK+DEVELOPMENT;%F0%9F%9A%80+UNLOCKING+NEW+SKILLS+EVERY+DAY)" alt="Roadmap Animation"/>
 
-<div align="center">
+\<br/>\<br/>
 
-### 💎 Turning Ideas Into Digital Experiences
+\<table>
+\<tr>
+\<td align="center" width="500">
 
-*Here are some of the projects I've worked on.*
+### \<img src="[https://img.shields.io/badge/01-HTML-22C55E?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/01-HTML-22C55E?style=for-the-badge\&logo=html5\&logoColor=white)"/>
 
-</div>
+**COMPLETED**
 
-<table>
-<tr>
-<td width="50%" valign="top">
+\<img src="[https://geps.dev/progress/100?dangerColor=800000&warningColor=ff9900&successColor=22C55E](https://geps.dev/progress/100?dangerColor=800000\&warningColor=ff9900\&successColor=22C55E)" width="350"/>
 
-<div align="center">
+\<br/>
+
+### \<img src="[https://img.shields.io/badge/02-CSS-22C55E?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/02-CSS-22C55E?style=for-the-badge\&logo=css3\&logoColor=white)"/>
+
+**COMPLETED**
+
+\<img src="[https://geps.dev/progress/100?dangerColor=800000&warningColor=ff9900&successColor=22C55E](https://geps.dev/progress/100?dangerColor=800000\&warningColor=ff9900\&successColor=22C55E)" width="350"/>
+
+\<br/>
+
+### \<img src="[https://img.shields.io/badge/03-JAVASCRIPT-F59E0B?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/03-JAVASCRIPT-F59E0B?style=for-the-badge\&logo=javascript\&logoColor=black)"/>
+
+**IN PROGRESS**
+
+\<img src="[https://geps.dev/progress/70?dangerColor=800000&warningColor=ff9900&successColor=F59E0B](https://geps.dev/progress/70?dangerColor=800000\&warningColor=ff9900\&successColor=F59E0B)" width="350"/>
+
+\<br/>
+
+### \<img src="[https://img.shields.io/badge/04-FRONTEND-0EA5E9?style=for-the-badge&logo=react&logoColor=white](https://img.shields.io/badge/04-FRONTEND-0EA5E9?style=for-the-badge\&logo=react\&logoColor=white)"/>
+
+**NEXT UP**
+
+\<img src="[https://geps.dev/progress/0?dangerColor=800000&warningColor=ff9900&successColor=38BDF8](https://geps.dev/progress/0?dangerColor=800000\&warningColor=ff9900\&successColor=38BDF8)" width="350"/>
+
+\<br/>
+
+### \<img src="[https://img.shields.io/badge/05-BACKEND-8B5CF6?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/05-BACKEND-8B5CF6?style=for-the-badge\&logo=nodedotjs\&logoColor=white)"/>
+
+**NEXT UP**
+
+\<img src="[https://geps.dev/progress/0?dangerColor=800000&warningColor=ff9900&successColor=8B5CF6](https://geps.dev/progress/0?dangerColor=800000\&warningColor=ff9900\&successColor=8B5CF6)" width="350"/>
+
+\<br/>
+
+### \<img src="[https://img.shields.io/badge/06-FULL%20STACK-00D9FF?style=for-the-badge&logo=rocket&logoColor=white](https://img.shields.io/badge/06-FULL%20STACK-00D9FF?style=for-the-badge\&logo=rocket\&logoColor=white)"/>
+
+**ULTIMATE GOAL**
+
+\<img src="[https://geps.dev/progress/0?dangerColor=800000&warningColor=ff9900&successColor=00D9FF](https://geps.dev/progress/0?dangerColor=800000\&warningColor=ff9900\&successColor=00D9FF)" width="350"/>
+
+\</td>
+\</tr>
+\</table>
+
+\<br/>
+
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0\:FF006E,50:00F0FF,100:00FF88&height=4&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0\:FF006E,50:00F0FF,100:00FF88\&height=4\&section=header)" width="85%"/>
+
+\</div>
+
+\<br/>
+
+\<!-- MATRIX DIVIDER -->
+
+\<div align="center">
+\<img src="[https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif](https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif)" width="100%" alt="Matrix Divider"/>
+\</div>
+
+\<!-- ═══════════════════════════════════════════════════════
+&#x20;                     GITHUB ANALYTICS
+═══════════════════════════════════════════════════════ -->
+
+\<h2 align="center">📊 GITHUB ANALYTICS\</h2>
+
+\<div align="center">
+
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2500&pause=700&color=00F0FF&center=true&vCenter=true&width=650&lines=MY+CODING+JOURNEY+IN+NUMBERS;%E2%9A%A1+EVERY+COMMIT+COUNTS;%F0%9F%94%A5+KEEP+PUSHING+FORWARD](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=16\&duration=2500\&pause=700\&color=00F0FF\&center=true\&vCenter=true\&width=650\&lines=MY+CODING+JOURNEY+IN+NUMBERS;%E2%9A%A1+EVERY+COMMIT+COUNTS;%F0%9F%94%A5+KEEP+PUSHING+FORWARD)" alt="Analytics Animation"/>
+
+\<br/>\<br/>
+
+\<a href="[https://github.com/FahrizaAgustiawan](https://github.com/FahrizaAgustiawan)">
+\<img width="95%" src="[https://streak-stats.demolab.com?user=FahrizaAgustiawan&theme=tokyonight&hide_border=true&background=0D1117&ring=00F0FF&fire=FF006E&currStreakLabel=00F0FF&sideLabels=CBD5E1&dates=64748B](https://streak-stats.demolab.com?user=FahrizaAgustiawan\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=00F0FF\&fire=FF006E\&currStreakLabel=00F0FF\&sideLabels=CBD5E1\&dates=64748B)" alt="GitHub Streak"/>
+\</a>
+
+\<br/>\<br/>
+
+\<a href="[https://github.com/FahrizaAgustiawan](https://github.com/FahrizaAgustiawan)">
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=FahrizaAgustiawan&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00F0FF&icon_color=FF006E&text_color=CBD5E1&ring_color=8B5CF6](https://github-readme-stats.vercel.app/api?username=FahrizaAgustiawan\&show_icons=true\&count_private=true\&hide_border=true\&bg_color=0D1117\&title_color=00F0FF\&icon_color=FF006E\&text_color=CBD5E1\&ring_color=8B5CF6)" alt="GitHub Statistics"/>
+\</a>
+\<a href="[https://github.com/FahrizaAgustiawan](https://github.com/FahrizaAgustiawan)">
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=FahrizaAgustiawan&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=00F0FF&text_color=CBD5E1](https://github-readme-stats.vercel.app/api/top-langs/?username=FahrizaAgustiawan\&layout=compact\&langs_count=8\&hide_border=true\&bg_color=0D1117\&title_color=00F0FF\&text_color=CBD5E1)" alt="Top Languages"/>
+\</a>
+
+\<br/>\<br/>
+
+\<a href="[https://github.com/ashutosh00710/github-readme-activity-graph](https://github.com/ashutosh00710/github-readme-activity-graph)">
+\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=FahrizaAgustiawan&bg_color=0D1117&color=00F0FF&line=8B5CF6&point=FF006E&area=true&hide_border=true&custom_title=FAHRIZA](https://github-readme-activity-graph.vercel.app/graph?username=FahrizaAgustiawan\&bg_color=0D1117\&color=00F0FF\&line=8B5CF6\&point=FF006E\&area=true\&hide_border=true\&custom_title=FAHRIZA)'S%20CONTRIBUTION%20GRAPH" alt="Activity Graph"/>
+\</a>
+
+\<br/>\<br/>
+
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0\:FF006E,25:8B5CF6,50:00F0FF,75:00FF88,100\:FFD700&height=4&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0\:FF006E,25:8B5CF6,50:00F0FF,75:00FF88,100\:FFD700\&height=4\&section=header)" width="85%"/>
+
+\</div>
+
+\<!-- ═══════════════════════════════════════════════════════
+&#x20;                      WORKING ON
+═══════════════════════════════════════════════════════ -->
+
+\<div align="center">
+
+\<h2>💻 WHAT I'M WORKING ON\</h2>
+
+\<br/>
+
+\<table> \<tr> \<th align="center" width="33%">
+
+\<img src="[https://img.shields.io/badge/01-LEARNING-8B5CF6?style=for-the-badge](https://img.shields.io/badge/01-LEARNING-8B5CF6?style=for-the-badge)"/>
+
+\</th>
+\<th align="center" width="33%">
+
+\<img src="[https://img.shields.io/badge/02-BUILDING-00BFFF?style=for-the-badge](https://img.shields.io/badge/02-BUILDING-00BFFF?style=for-the-badge)"/>
+
+\</th>
+\<th align="center" width="33%">
+
+\<img src="[https://img.shields.io/badge/03-IMPROVING-00C896?style=for-the-badge](https://img.shields.io/badge/03-IMPROVING-00C896?style=for-the-badge)"/>
+
+\</th> \</tr> \<tr> \<td align="center">
+
+\<br/>
+
+**🌱 Web Fundamentals**
+
+**⚡ JavaScript**
+
+**🔧 Git & GitHub**
+
+**📚 Programming Logic**
+
+\<br/>
+
+\</td>
+\<td align="center">
+
+\<br/>
+
+**🚀 Small Projects**
+
+**🌐 Personal Website**
+
+**💻 Web Applications**
+
+**🎨 Experiments**
+
+\<br/>
+
+\</td>
+\<td align="center">
+
+\<br/>
+
+**🧠 Problem Solving**
+
+**✨ Clean Code**
+
+**🎨 UI/UX Design**
+
+**⚙️ Development Workflow**
+
+\<br/>
+
+\</td>
+\</tr>
+\</table>
+
+\</div>
+
+\<!-- ═══════════════════════════════════════════════════════
+&#x20;                  CONTRIBUTION UNIVERSE
+═══════════════════════════════════════════════════════ -->
+
+\<div align="center">
+
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0\:FF006E,50:8B5CF6,100:00F0FF&height=3&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0\:FF006E,50:8B5CF6,100:00F0FF\&height=3\&section=header)" width="85%"/>
+
+\<h2>👾 CONTRIBUTION UNIVERSE\</h2>
+
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2500&pause=700&color=00FF88&center=true&vCenter=true&width=650&lines=EVERY+PIXEL+TELLS+A+STORY;%F0%9F%90%8D+MY+CODING+ACTIVITY+IN+MOTION](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=16\&duration=2500\&pause=700\&color=00FF88\&center=true\&vCenter=true\&width=650\&lines=EVERY+PIXEL+TELLS+A+STORY;%F0%9F%90%8D+MY+CODING+ACTIVITY+IN+MOTION)" alt="Contribution Animation"/>
+
+\<br/>\<br/>
+
+\<!-- GALAGA CONTRIBUTION GRAPH -->
+
+\<picture>
+\<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/rhellokitty/rhellokitty/output/galaga-contribution-graph-dark.svg](https://raw.githubusercontent.com/rhellokitty/rhellokitty/output/galaga-contribution-graph-dark.svg)"/>
+\<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/rhellokitty/rhellokitty/output/galaga-contribution-graph.svg](https://raw.githubusercontent.com/rhellokitty/rhellokitty/output/galaga-contribution-graph.svg)"/>
+\<img src="[https://raw.githubusercontent.com/rhellokitty/rhellokitty/output/galaga-contribution-graph-dark.svg](https://raw.githubusercontent.com/rhellokitty/rhellokitty/output/galaga-contribution-graph-dark.svg)" alt="Galaga Contribution Graph" width="100%"/>
+\</picture>
+
+\<br/>\<br/>
+
+\<!-- MATRIX RAIN -->
+
+\<img src="[https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif](https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif)" width="100%" alt="Matrix Rain"/>
+
+\<br/>\<br/>
+
+\<!-- SNAKE ANIMATION -->
+
+\<img src="[https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake" width="100%"/>
+
+\<br/>\<br/>
+
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0\:FF006E,25:8B5CF6,50:00F0FF,75:00FF88,100\:FFD700&height=4&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0\:FF006E,25:8B5CF6,50:00F0FF,75:00FF88,100\:FFD700\&height=4\&section=header)" width="85%"/>
+
+\</div>
+
+\<!-- ═══════════════════════════════════════════════════════
+&#x20;                      FEATURED PROJECTS
+═══════════════════════════════════════════════════════ -->
+
+\<h2 align="center">🚀 FEATURED PROJECTS\</h2>
+
+\<div align="center">
+
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2500&pause=700&color=FF00FF&center=true&vCenter=true&width=650&lines=CREATING+SOMETHING+FROM+NOTHING;%E2%9C%A8+IDEAS+INTO+REALITY](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=16\&duration=2500\&pause=700\&color=FF00FF\&center=true\&vCenter=true\&width=650\&lines=CREATING+SOMETHING+FROM+NOTHING;%E2%9C%A8+IDEAS+INTO+REALITY)" alt="Projects Animation"/>
+
+\</div>
+
+\<table>
+\<tr>
+\<td width="50%" valign="top">
+
+\<div align="center">
 
 ### 🚀 NEXORA
 
-<img src="https://img.shields.io/badge/PROJECT-ORDER%20MANAGEMENT-7027D8?style=for-the-badge" alt="Nexora"/>
+\<img src="[https://img.shields.io/badge/ORDER%20MANAGEMENT-8B5CF6?style=for-the-badge&logo=rocket&logoColor=white](https://img.shields.io/badge/ORDER%20MANAGEMENT-8B5CF6?style=for-the-badge\&logo=rocket\&logoColor=white)"/>
 
-<br/><br/>
+\</div>
 
-</div>
+A project for managing business operations and digital orders.
 
-A project focused on managing business operations through a practical digital interface.
-
-**Key Features**
+**Features:**
 
 - 📦 Order Management
 - 🛍️ Product Management
 - 👥 Customer Management
 - 💰 Discount Management
-- ⚙️ Bulk Order Updates
+- ⚡ Bulk Order Updates
 
-**Focus:** Data management, functionality, and user experience.
+\</td>
+\<td width="50%" valign="top">
 
-</td>
-<td width="50%" valign="top">
-
-<div align="center">
+\<div align="center">
 
 ### 🍿 GENZ SNACK STORE
 
-<img src="https://img.shields.io/badge/PROJECT-ONLINE%20STORE-009B83?style=for-the-badge" alt="GenZ Snack Store"/>
+\<img src="[https://img.shields.io/badge/ONLINE%20SNACK%20STORE-00BFA6?style=for-the-badge&logo=shopify&logoColor=white](https://img.shields.io/badge/ONLINE%20SNACK%20STORE-00BFA6?style=for-the-badge\&logo=shopify\&logoColor=white)"/>
 
-<br/><br/>
+\</div>
 
-</div>
+A digital snack store designed to simplify product discovery and browsing.
 
-A snack store concept designed to make discovering and browsing products easier.
-
-**Key Features**
+**Features:**
 
 - 🍪 Product Categories
+- 🔎 Product Filtering
 - 🛒 Product Browsing
-- 🔎 Category Filtering
 - 📱 Responsive Interface
 - 🎨 User-Friendly Design
 
-**Focus:** Frontend development, product discovery, and interface design.
+\</td> \</tr> \</table>
 
-</td>
-</tr>
-</table>
+\<div align="center">
 
-<div align="center">
+\<br/>
 
-<br/>
+\<a href="[https://github.com/FahrizaAgustiawan?tab=repositories](https://github.com/FahrizaAgustiawan?tab=repositories)">
+\<img src="[https://img.shields.io/badge/EXPLORE%20ALL%20MY%20PROJECTS-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE%20ALL%20MY%20PROJECTS-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
 
-<a href="https://github.com/FahrizaAgustiawan?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories"/>
-</a>
+\</div>
 
-</div>
+\<!-- ═══════════════════════════════════════════════════════
+&#x20;                    FINAL NEON SECTION
+═══════════════════════════════════════════════════════ -->
 
----
+\<div align="center">
 
-<!-- ═══════════════════════════════════════════════════════ -->
-<!--                    GITHUB ANALYTICS                      -->
-<!-- ═══════════════════════════════════════════════════════ -->
+\<img src="[https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif](https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif)" width="100%" alt="Matrix Animation"/>
 
-<h2 align="center">05 &nbsp; | &nbsp; GITHUB ANALYTICS</h2>
+\<br/>\<br/>
 
-<div align="center">
+\<h2>🌠 LET'S CONNECT & CREATE SOMETHING AMAZING\</h2>
 
-### 📊 My GitHub Statistics
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3000&pause=800&color=00F0FF&center=true&vCenter=true&width=800&lines=THANKS+FOR+VISITING+MY+PROFILE!+%F0%9F%92%99;LET](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=20\&duration=3000\&pause=800\&color=00F0FF\&center=true\&vCenter=true\&width=800\&lines=THANKS+FOR+VISITING+MY+PROFILE!+%F0%9F%92%99;LET)'S+BUILD+SOMETHING+EXTRAORDINARY!;%F0%9F%9A%80+SEE+YOU+IN+THE+NEXT+COMMIT!" alt="Goodbye Animation"/>
 
-*Tracking my coding journey, contributions, and development activity.*
+\<br/>\<br/>
 
-<br/>
+\<a href="mailto\:Fahfifa54321\@gmail.com">
+\<img src="[https://img.shields.io/badge/CONTACT%20ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/CONTACT%20ME-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+\</a>
+\<a href="[https://www.linkedin.com/in/fahriza-agustiawan-141113430](https://www.linkedin.com/in/fahriza-agustiawan-141113430)">
+\<img src="[https://img.shields.io/badge/LET](https://img.shields.io/badge/LET)'S%20CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+\</a>
+\<a href="[https://instagram.com/Agustiawan_fahriza](https://instagram.com/Agustiawan_fahriza)">
+\<img src="[https://img.shields.io/badge/FOLLOW%20ME-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/FOLLOW%20ME-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)"/>
+\</a>
 
-<a href="https://github.com/FahrizaAgustiawan">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=FahrizaAgustiawan&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=8B5CF6&text_color=C9D1D9&ring_color=00E5FF" alt="GitHub Statistics"/>
-</a>
-<a href="https://github.com/FahrizaAgustiawan">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FahrizaAgustiawan&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=C9D1D9" alt="Most Used Languages"/>
-</a>
+\<br/>\<br/>
 
-<br/><br/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,15\:FF006E,35:8B5CF6,55:00F0FF,75:00FF88,100\:FFD700&height=150&section=footer&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,15\:FF006E,35:8B5CF6,55:00F0FF,75:00FF88,100\:FFD700\&height=150\&section=footer\&animation=twinkling)" width="100%"/>
 
-<a href="https://github.com/FahrizaAgustiawan">
-<img width="75%" src="https://streak-stats.demolab.com?user=FahrizaAgustiawan&theme=tokyonight&hide_border=true&background=0D1117&ring=00E5FF&fire=8B5CF6&currStreakLabel=00E5FF&sideLabels=C9D1D9&dates=64748B" alt="GitHub Streak Statistics"/>
-</a>
+### ⚡ CODE • CREATE • INNOVATE • REPEAT ⚡
 
-</div>
+\<sub>Designed with passion by \<b>FAHRIZA AGUSTIAWAN\</b>\</sub>
 
----
+\<sub>© 2026 — NEVER STOP BUILDING YOUR FUTURE.\</sub>
 
-<!-- ═══════════════════════════════════════════════════════ -->
-<!--                 CONTRIBUTION ANIMATION                   -->
-<!-- ═══════════════════════════════════════════════════════ -->
-
-<h2 align="center">06 &nbsp; | &nbsp; CONTRIBUTION UNIVERSE</h2>
-
-<div align="center">
-
-### 🐍 My Coding Activity
-
-*Every contribution represents dedication, consistency, and progress.*
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
-
-<br/><br/>
-
-<a href="https://github.com/FahrizaAgustiawan?tab=overview">
-<img src="https://img.shields.io/badge/VIEW%20MY%20CONTRIBUTIONS-161B22?style=for-the-badge&logo=github&logoColor=white" alt="View Contributions"/>
-</a>
-
-</div>
-
----
-
-<!-- ═══════════════════════════════════════════════════════ -->
-<!--                     CURRENT FOCUS                        -->
-<!-- ═══════════════════════════════════════════════════════ -->
-
-<h2 align="center">07 &nbsp; | &nbsp; CURRENT FOCUS</h2>
-
-<div align="center">
-
-### 🎯 Three Things That Drive My Growth
-
-<br/>
-
-<table>
-<tr>
-<td align="center" width="33%">
-
-<img src="https://img.shields.io/badge/01-LEARNING-7027D8?style=for-the-badge" alt="Learning"/>
-
-<br/><br/>
-
-### 🌱 LEARN
-
-- JavaScript
-- Web Fundamentals
-- Programming Logic
-- Git & GitHub
-
-</td>
-<td align="center" width="33%">
-
-<img src="https://img.shields.io/badge/02-BUILDING-007FA8?style=for-the-badge" alt="Building"/>
-
-<br/><br/>
-
-### 🔨 BUILD
-
-- Small Projects
-- Personal Website
-- Web Applications
-- Creative Experiments
-
-</td>
-<td align="center" width="33%">
-
-<img src="https://img.shields.io/badge/03-IMPROVING-00865B?style=for-the-badge" alt="Improving"/>
-
-<br/><br/>
-
-### 🚀 IMPROVE
-
-- Problem Solving
-- Clean Code
-- UI/UX Design
-- Development Workflow
-
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-<!-- ═══════════════════════════════════════════════════════ -->
-<!--                    DEVELOPER PHILOSOPHY                  -->
-<!-- ═══════════════════════════════════════════════════════ -->
-
-<h2 align="center">08 &nbsp; | &nbsp; DEVELOPER PHILOSOPHY</h2>
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=3500&pause=1000&color=8B5CF6&center=true&vCenter=true&width=750&height=100&lines=THINK+CREATIVELY.;CODE+INTENTIONALLY.;BUILD+FEARLESSLY.;NEVER+STOP+LEARNING." alt="Developer Philosophy"/>
-
-<br/><br/>
-
-| PRINCIPLE | MY MINDSET |
-|:---|:---|
-| 🧠 Continuous Learning | There is always something new to discover. |
-| 💡 Creative Thinking | Every problem has an opportunity for innovation. |
-| ⚙️ Clean Development | Write code that is readable and maintainable. |
-| 🔥 Consistency | Small improvements create meaningful progress. |
-| 🚀 Innovation | Experiment, explore, and build something different. |
-
-</div>
-
----
-
-<!-- ═══════════════════════════════════════════════════════ -->
-<!--                       CONNECT                            -->
-<!-- ═══════════════════════════════════════════════════════ -->
-
-<h2 align="center">09 &nbsp; | &nbsp; LET'S CONNECT</h2>
-
-<div align="center">
-
-### 🤝 Let's Create Something Extraordinary!
-
-I'm always excited to connect with developers, exchange knowledge, explore new technologies, and collaborate on interesting projects.
-
-<br/>
-
-<a href="mailto:Fahfifa54321@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL%20ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Me"/>
-</a>
-<a href="https://www.linkedin.com/in/fahriza-agustiawan-141113430">
-<img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://instagram.com/Agustiawan_fahriza">
-<img src="https://img.shields.io/badge/FOLLOW%20ON%20INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&section=footer&color=0:00F5A0,30:00CFFF,65:7027D8,100:080B1A&animation=twinkling"/>
-
-### ⚡ DREAM BIG. CODE SMART. BUILD THE FUTURE.
-
-**Thanks for visiting my GitHub profile!** 💙
-
-<sub>Designed with passion by <b>Fahriza Agustiawan</b></sub>
-
-<sub>© 2026 • Learn Something New Every Day.</sub>
-
-</div>
+\</div>
